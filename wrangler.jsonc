@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mcp-demo-day",
+  "compatibility_date": "2025-05-25",
+  "assets": {
+    "directory": "./dist"
+  }
+}

@@ -1,0 +1,50 @@
+import { SlideContainer } from "@/components"
+
+export function TitleSlide() {
+  return (
+    <SlideContainer>
+      <div className="flex w-full max-w-5xl flex-col items-center gap-8 md:flex-row md:items-center md:justify-between md:gap-16">
+        {/* Text content */}
+        <div className="flex flex-col gap-4 text-center md:text-left">
+          <h1 className="text-foreground-100">MCP Better with Code Mode</h1>
+          <p className="font-mono text-2xl text-accent-100">12/10</p>
+
+          <div className="mt-4 flex flex-col gap-2">
+            <h3 className="text-foreground-100">rita kozlov</h3>
+            <p className="text-foreground-200">
+              vp ai & developers at cloudflare
+            </p>
+            <a
+              href="https://twitter.com/ritakozlov_"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-mono text-accent-100 transition-opacity hover:opacity-70"
+            >
+              @ritakozlov_
+            </a>
+          </div>
+        </div>
+
+        {/* Photo placeholder */}
+        <div className="flex-shrink-0">
+          <div className="relative size-48 overflow-hidden rounded-2xl border-2 border-border-100 bg-background-200 md:size-64">
+            {/* Replace src with your actual photo */}
+            <img
+              src="/photo.jpg"
+              alt="Rita Kozlov"
+              className="h-full w-full object-cover"
+              onError={(e) => {
+                // Hide image on error and show placeholder
+                e.currentTarget.style.display = "none"
+                e.currentTarget.nextElementSibling?.classList.remove("hidden")
+              }}
+            />
+            <div className="hidden absolute inset-0 flex items-center justify-center text-foreground-200">
+              <span className="font-mono text-sm">photo.jpg</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </SlideContainer>
+  )
+}

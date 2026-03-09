@@ -1,0 +1,6 @@
+export { TitleSlide } from "./TitleSlide"
+export { MemeSlide } from "./MemeSlide"
+export { QuoteSlide } from "./QuoteSlide"
+export { ArchitectureSlide } from "./ArchitectureSlide"
+export { CodeSlide } from "./CodeSlide"
+export { ThankYouSlide } from "./ThankYouSlide"
